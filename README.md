@@ -21,6 +21,12 @@
   </thead>
   <tbody>
     <tr>
+      <td><b>PhasorNet: Escaping the Coordinate Trap for Physics-Informed Neural Networks in Extrapolation</b></td>
+      <td><b>AAAI</b></td>
+      <td><b>2027</b></td>
+      <td><a href="https://github.com/YS19999/PhasorNet"><b>Code</b></a></td>
+    </tr>
+    <tr>
       <td><b>Instruction-guided distribution maximization for general few-shot intent recognition</b></td>
       <td><b>IEEE TPAMI</b></td>
       <td><b>2026</b></td>
