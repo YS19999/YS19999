@@ -5,7 +5,8 @@
 	Welcome to my page! </br> 
 	I'm <b>Yangshun</b> (<b>杨顺</b>). Currently, I am pursuing a doctoral degree at Sichuan University (Enroll in 2025.9). </br> 
 	My current main research areas include: physics-informed neural networks, intent recognition, multi-label classification, cross-domain learning, few-shot learning, meta-learning, multimodal processing and learning. </br>
-	Welcome to have a discussion with me, especially in the areas that interest you. Please contact me via Email.
+	Welcome to have a discussion with me, especially in the areas that interest you. Please contact me via Email. </br>
+	<a href="https://scholar.google.com/citations?hl=en&user=Y5-DZIsAAAAJ&view_op=list_works&gmla=AD5itApeWZBLbOIL94FhUGSoqd6EbazoEqVuUBoDQf2MaKQrAovcqmmiVOqO-bsin-BYS5wfKBGE4TMEpPR0YeoF"><b>Google Scholar</b></a>
 </p>
 <h3>News!!! (Open source projects)</h3>
 <table>
